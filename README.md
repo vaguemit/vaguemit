@@ -54,7 +54,7 @@
 - :trophy: **Codeforces Candidate Master** — Rating **1898** (Peak **2029**), Top **3%** globally
 - :muscle: **1000+ problems** solved across Codeforces, LeetCode, GeeksForGeeks, HackerRank, CSES, USACO, and CodeChef
 - :fire: Built **[AlgoAtlas](https://github.com/vaguemit)** — a full-stack CP platform with **400+ active users** and <500ms API response times
-- :desktop_computer: Shipped **[GhostDesk](https://ghost-desk.app)** — a cross-platform AI overlay (Windows + macOS) with automated billing and device-locked licensing
+
 
 <div align="center">
   <picture>
