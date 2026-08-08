@@ -10,7 +10,7 @@
 - :school: Studying **B.Tech CSE (AI)** at **UIT, Karnavati University** *(2023 – 2027)*
 - :earth_asia: Based in **Ahmedabad, India**
 - :trophy: **Codeforces Candidate Master** — Rating **1898** (Peak **2029**), Top **3%** globally
-- :rocket: Founder of **[GhostDesk](https://ghost-desk.app)** — an AI stealth overlay for meetings
+
 - :computer: Currently interning as **AI Engineer** at Kamnath Pvt. Ltd.
 - :monocle_face: Interests: building things, competitive programming, and sleeping very deeply
 - :ok_hand: Fun fact: I sleep for 18 hours on Sundays ~~productivity? never heard of it~~
